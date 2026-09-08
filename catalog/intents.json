@@ -95817,5 +95817,52 @@
   "compat": "unknown",
   "featured": false,
   "analyzed_at": "2026-09-04T01:40:47.378Z"
+ },
+ "MrmoLabs/dsh-yorha-ui": {
+  "repo": "MrmoLabs/dsh-yorha-ui",
+  "lists": [
+   "plugin"
+  ],
+  "dshCategory": "skin",
+  "isDshPlugin": true,
+  "dshSignals": [
+   "cordis.patch.yml",
+   "dsh-plugin-topic",
+   "keyword-dsh",
+   "readme-mentions-dsh"
+  ],
+  "manifestType": "cordis.patch.yml",
+  "language": "TypeScript",
+  "intent": "A NieR:Automata / YoRHa-inspired industrial terminal theme for DeepSeek Harness Web, with sand-and-charcoal light/dark palettes, square geometry, interface-wide styling, and no runtime CDN or image dependencies.",
+  "intentEn": "A NieR:Automata / YoRHa-inspired industrial terminal theme for DeepSeek Harness Web, with sand-and-charcoal light/dark palettes, square geometry, interface-wide styling, and no runtime CDN or image dependencies.",
+  "intentZh": "面向 DeepSeek Harness Web 的 NieR:Automata / YoRHa 风格工业终端主题，提供沙色/炭黑明暗配色、直角几何与全界面统一样式，运行时无需 CDN 或图片依赖。",
+  "zhSource": "native",
+  "enSource": "native",
+  "needsReview": false,
+  "techStack": [
+   "TypeScript",
+   "esm"
+  ],
+  "keyDeps": [],
+  "entry": "dist/index.js",
+  "stars": 0,
+  "forks": 0,
+  "created_at": "2026-09-07T14:14:43Z",
+  "updated_at": "2026-09-08T02:31:04Z",
+  "license": "MIT",
+  "open_issues": 0,
+  "topics": [
+   "deepseek-harness",
+   "dsh",
+   "dsh-plugin",
+   "nier-automata",
+   "typescript",
+   "ui-theme",
+   "yorha"
+  ],
+  "cloned": false,
+  "compat": "unknown",
+  "featured": false,
+  "analyzed_at": "2026-09-08T05:36:00.000Z"
  }
 }

@@ -1,6 +1,6 @@
 # Blue-Whale-Harness · DSH 插件总表（中英双语意图）
 
-> 自动生成于 2026-09-04 ｜ 共 **1960** 个仓库 ｜ 真·DSH 插件 **1821** 个 ｜ 已克隆 **1778** 个 ｜ 源码总体积 **6119.6MB**（不含 .git）
+> 自动生成于 2026-09-08 ｜ 共 **1961** 个仓库 ｜ 真·DSH 插件 **1822** 个 ｜ 已克隆 **1778** 个 ｜ 源码总体积 **6119.6MB**（不含 .git）
 
 | 仓库 | 意图(中文) | Intent(English) | 分类 | 真DSH | 语言 | STAR | FORK | 大小 | 创建 | 更新 | License | 兼容 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -1963,4 +1963,5 @@
 | [mozhuanzuojing/dsh-vscode](https://github.com/mozhuanzuojing/dsh-vscode) | 在 VSCode 辅助侧边栏内嵌 100% 原版 DeepSeek Harness (DSH) Web 界面；点击对话/轨迹里的文件路径直接在 VSCode 编辑器打开（本地代理  | Embeds the 100% original DeepSeek Harness (DSH) Web UI in a VSCode auxiliary sidebar; clic | ui | no | TypeScript | 0 | 0 |  | 2026-08-21 | 2026-08-22 | MIT | unknown |
 | [ywleeo/dsh-vision-dashscope](https://github.com/ywleeo/dsh-vision-dashscope) | 基于阿里云百炼 DashScope 的 MCP server 插件，为纯文本 Agent 提供图片/视频/音频识别与生成能力。大视频/大文件自动走官方临时 OSS 直传（单文件上限 | A DashScope (Alibaba Bailian) MCP plugin giving text-only agents image/video/audio recogni | tools | yes | Python | 0 | 0 |  | 2026-08-19 | 2026-08-19 | NOASSERTION | unknown |
 | [QinLuza/dsh-file-undo](https://github.com/QinLuza/dsh-file-undo) | dsh-file-undo 是一个文件级的撤销器，范围只有 write/edit 两个工具，但在这个范围内是实测可用的：拦截 → 快照 → 列出 → 还原，全链路跑通。如果你的 a | dsh-file-undo is a straightforward file-level undo mechanism scoped to the write and edit  | utility | yes | JavaScript | 0 | 0 |  | 2026-08-16 | 2026-08-22 | MIT | unknown |
+| [MrmoLabs/dsh-yorha-ui](https://github.com/MrmoLabs/dsh-yorha-ui) | 面向 DeepSeek Harness Web 的 NieR:Automata / YoRHa 风格工业终端主题，提供沙色/炭黑明暗配色、直角几何与全界面统一样式，运行时无需 CD | A NieR:Automata / YoRHa-inspired industrial terminal theme for DeepSeek Harness Web, with  | skin | yes | TypeScript | 0 | 0 |  | 2026-09-07 | 2026-09-08 | MIT | unknown |
 | [gxx950224/SapBuddy-dsh](https://github.com/gxx950224/SapBuddy-dsh) | SapBuddy-dsh | SapBuddy-dsh | tools | yes | TypeScript | 3 | 0 | 1.1MB | 2026-08-14 | 2026-08-14 | MIT | unknown |
